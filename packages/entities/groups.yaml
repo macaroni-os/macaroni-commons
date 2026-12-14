@@ -6526,6 +6526,20 @@ groups:
     gshadow:
       password: "!"
 
+  argocd:
+    gid: 550
+    password: x
+    user:
+      uid: 550
+      gid: 550
+      homedir: /var/lib/argocd
+      shell: /sbin/nologin
+      password: x
+    shadow:
+      password: "!"
+    gshadow:
+      password: "!"
+
   nogroup:
     gid: 65533
     # TODO: to check
